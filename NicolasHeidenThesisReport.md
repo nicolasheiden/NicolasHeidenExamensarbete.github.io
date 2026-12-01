@@ -16,6 +16,8 @@ The movement system in Mistborn is distinctive and becomes increasingly intricat
 ## 3 Research
 When it came to researching the topic, I started by looking for other Mistborn fan games that had been made. There turned out to be very few, with some being 2D games and others not quite matching the kind of gameplay I envisioned for a Mistborn game. I therefore started looking at other games that I wanted my game to take inspiration from, such as Spider-Man (PS4), Batman: Arkham City, and Assassin's Creed. One game that I remember particularly enjoying in terms of game feel was an Attack on Titan fan game made in Unity. The game placed the player in a city filled with enemies and allowed them to learn how to maneuver through the environment using the tools provided. It was brutally difficult, but learning how to control acceleration and where to place your hookshots to navigate the environment was incredibly satisfying. This was something I wanted to capture in my own game as well, creating a movement system where players are rewarded for learning the mechanics, improving their control, and mastering the movement.
 
+I decided on making a small sandbox city where the player would use the movement system to traverse the city in however they pleased. I wanted to really focus on feeling the speed, so I knew having some basic visual cews would work really well. I looked into how the Spiderman-Man and Batman games did that and there were two main takeaways: FOV (Field of View) change and speed lines.
+
 ## 4 Process
 
 ## 5 Showcase
