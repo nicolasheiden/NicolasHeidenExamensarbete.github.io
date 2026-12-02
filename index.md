@@ -42,7 +42,7 @@ After finishing the Allomantic line system, it was time to start working on the 
 
 I also needed to account for situations where the player was not moving or was jumping. If the player was standing still, the movement direction would be treated as pointing straight upwards. When jumping, the direction would also point upwards, but if the player was moving horizontally at the same time, the direction would become diagonal to account for both vertical and horizontal movement. I used a yellow debug arrow to visualize this calculated direction, making it easier to understand and adjust the system during development. The AllomancyMovement script would then go through the nearbyMetalObjects list and compare the direction of each metal object relative to the player with the calculated opposite movement direction. The object that best matched this direction would be selected as the anchor, allowing the player to Steelpush against it. To make the selected anchor easier to identify, I changed its Line Renderer color from light blue to dark blue.
 
-<img src="ThesisImages/LineandYellowArrow.png" alt="Yellow Arrow debug" width="376">
+<img src="ThesisImages/LineandYellowArrow.PNG" alt="Yellow Arrow debug" width="376">
 <img src="ThesisImages/SteelPushExample.gif" alt="Steel Push example">
 
 
@@ -58,7 +58,7 @@ During development, I encountered an issue where spawned coins did not inherit t
 
 Another feature from Mistborn I wanted to implement was retrieving the coins that had been dropped. I made a function called SuckCoins which would shoot all the nearby coins towards the player and then be added to their coint count. The coins needed to fly fast because otherwise if the player was moving faster than the coins they would never reach the player and get destroyed. I set their speed to a high number which worked fine.
 <img src="ThesisImages/SpawnAndSuckCoin.gif" alt="spawn and suck coin example">
-<img src="ThesisImages/SuckCoinFunction.png" alt="Suck Coin code">
+<img src="ThesisImages/SuckCoinFunction.PNG" alt="Suck Coin code">
 
 In Mistborn, the ability to push or pull on metal objects is affected by their weight and whether they are anchored to something. If an object weighs less than the Allomancer, pulling on it would cause the object to move towards them, while pushing against it would cause the object to move away rather than propel the Allomancer. However, I felt that implementing these rules would clash with the movement system I wanted to create. It would also add considerable complexity, both in terms of implementation and in how the player would need to learn and use the mechanics. I therefore decided to simplify the system so that Steelpushing and Ironpulling would always move the player, regardless of the object's weight or whether it was anchored. This allowed me to focus on creating a more fluid and accessible movement system.
 
@@ -78,15 +78,15 @@ My initial approach was to create a segmented cloak using constraints and a full
 
 
 
-<img src="ThesisImages/VinMistcloak.jpg" alt="Vin's Mistcloak"> <img src="ThesisImages/MistCloakingame.png" alt="My Mistcloak">
+<img src="ThesisImages/VinMistcloak.jpg" alt="Vin's Mistcloak"> <img src="ThesisImages/MistCloakingame.PNG" alt="My Mistcloak">
 
 With the main movement mechanics and visual elements implemented, the core of the game was in place. The different systems were brought together to create a Mistborn-inspired traversal experience, combining Steelpushing, Ironpulling, and the visual atmosphere of the world.
 
 ## 5 Showcase
-<img src="ThesisImages/KredikShaw.png" alt="Kredik Shaw">
-<img src="ThesisImages/SpeedLines.png" alt="Some Speed lines">
+<img src="ThesisImages/KredikShaw.PNG" alt="Kredik Shaw">
+<img src="ThesisImages/SpeedLines.PNG" alt="Some Speed lines">
 <img src="ThesisImages/CloakandJump.gif" alt="CloakMovement">
-<img src="ThesisImages/AllomanticLineToCoin.png" alt="LineToCoin">
+<img src="ThesisImages/AllomanticLineToCoin.PNG" alt="LineToCoin">
 <video controls><source src="ThesisImages/ObstacleCourseVid.mp4" type="video/mp4">Your browser does not support the video tag.</video>
 
 ## 6 Reflection
